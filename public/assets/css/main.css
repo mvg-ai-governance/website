@@ -211,3 +211,15 @@ section{scroll-margin-top:20px}
   html:not(.js) .menu-toggle { display: none; }
   html:not(.js) .mobile-menu { display: flex; flex-direction: column; gap: 10px; padding: 0 20px 20px; }
 }
+
+/* International language entry */
+.language-entry{min-height:100vh;display:grid;place-items:center;padding:24px;background:#F2F5F7}
+.entry-panel{width:min(100%,660px);text-align:center;background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(24px,5vw,50px);box-shadow:0 16px 45px #082b4915}
+.entry-logo{width:120px;height:auto;margin:0 auto 14px}
+.entry-panel h1{color:var(--navy);font-size:clamp(24px,4vw,38px);line-height:1.2;margin:0 0 12px}
+.entry-panel p{color:var(--text);margin:0 0 24px}
+.entry-languages{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.entry-languages a{flex:1;min-width:120px}
+/* Allow longer translated navigation labels to wrap as groups at intermediate widths. */
+html[lang="en"] .nav,html[lang="es"] .nav{flex-wrap:wrap}
+@media(max-width:900px){html:not(.js) .header .mobile-menu{display:flex;flex-direction:column;gap:10px;padding:0 20px 20px}}
