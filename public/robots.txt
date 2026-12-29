@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mvg-ai-governance.org/sitemap.xml
