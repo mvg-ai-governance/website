@@ -3,7 +3,7 @@ const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector(
 function setMenu(open) {
   menu.classList.toggle('visible', open);
   toggle.setAttribute('aria-expanded', String(open));
-  toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  toggle.setAttribute('aria-label', open ? toggle.dataset.menuClose : toggle.dataset.menuOpen);
   toggle.textContent = open ? '×' : '☰';
 }
 toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
