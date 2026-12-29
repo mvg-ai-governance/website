@@ -174,13 +174,15 @@ section{scroll-margin-top:20px}
 .hero-image{grid-column:1;grid-row:2}
 .hero-actions{grid-column:1;grid-row:3}}
 
-/* Motion: progressive enhancement; content stays visible by default. */
+/* Motion: progressive enhancement; content stays visible without JS or with reduced motion. */
 @media (prefers-reduced-motion: no-preference) {
   @keyframes reveal-on-scroll {
-    from { opacity: .25; transform: translateY(12px); }
+    from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
   }
-  .reveal-in { animation: reveal-on-scroll .42s ease-out both; animation-delay: var(--reveal-delay, 0ms); }
+  .reveal-pending { opacity: 0; }
+  .reveal-in { animation: reveal-on-scroll .65s ease-out both; animation-delay: var(--reveal-delay, 0ms); }
+  .reveal-pending:focus-within { opacity: 1; }
   .reveal-in:focus-within { animation: none; }
   .nav a:not(.btn) { position: relative; text-decoration: none; }
   .nav a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--teal); transform: scaleX(0); transform-origin: left; transition: transform .22s ease-out; }

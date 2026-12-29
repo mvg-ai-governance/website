@@ -27,17 +27,24 @@ document.addEventListener('keydown', e => {
   const observer = new IntersectionObserver((entries, io) => {
     entries.forEach(entry => {
       if (!entry.isIntersecting) return;
+      entry.target.classList.remove('reveal-pending');
       entry.target.classList.add('reveal-in');
       io.unobserve(entry.target);
     });
-  }, { threshold: 0.01 });
+  }, {
+    // Trigger when the element reaches 18% above the bottom of the viewport.
+    rootMargin: `0px 0px -${Math.round(window.innerHeight * 0.18)}px 0px`,
+    threshold: 0.01
+  });
   elements.forEach(el => {
     const bounds = el.getBoundingClientRect();
-    if (bounds.top < window.innerHeight && bounds.bottom > 0) return;
+    // Keep the initially visible content (and anything above it) available.
+    if (bounds.top < window.innerHeight) return;
     if (el.matches('.card') && window.matchMedia('(min-width: 901px)').matches) {
       const index = Array.from(el.parentElement.children).indexOf(el);
-      el.style.setProperty('--reveal-delay', Math.min(index, 4) * 55 + 'ms');
+      el.style.setProperty('--reveal-delay', Math.min(index, 4) * 90 + 'ms');
     }
     observer.observe(el);
+    el.classList.add('reveal-pending');
   });
 })();
