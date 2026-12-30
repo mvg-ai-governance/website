@@ -42,4 +42,22 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/metodologia/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/methodology/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/doe-ou-financie/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/doe-ou-financie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/dona-o-financia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/donate-or-fund/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/doe-ou-financie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/dona-o-financia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/dona-o-financia/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/doe-ou-financie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/dona-o-financia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/donate-or-fund/"/>
+  </url>
 </urlset>
