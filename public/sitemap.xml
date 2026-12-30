@@ -150,4 +150,58 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/licenciamiento/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/licensing/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/manifesto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/manifiesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/manifesto/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/manifesto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/manifiesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/manifesto/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/manifiesto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/manifesto/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/manifiesto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/manifesto/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/faq/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/faq/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/faq/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/contato/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/contato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/contact/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/contato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/contact/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/contacto/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/contato/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/contacto/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/contact/"/>
+  </url>
 </urlset>

@@ -1,18 +1,24 @@
 document.documentElement.classList.add('js');
 const toggle=document.querySelector('.menu-toggle'),menu=document.querySelector('#mobile-menu');
+const institutionalMenus=[...document.querySelectorAll('.institution-menu')];
+function closeInstitutionalMenus(except=null){institutionalMenus.forEach(item=>{if(item!==except)item.open=false;});}
 function setMenu(open) {
+  if(!toggle||!menu)return;
   menu.classList.toggle('visible', open);
   toggle.setAttribute('aria-expanded', String(open));
   toggle.setAttribute('aria-label', open ? toggle.dataset.menuClose : toggle.dataset.menuOpen);
   toggle.textContent = open ? '×' : '☰';
+  if(!open)closeInstitutionalMenus();
 }
-toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
-menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-    setMenu(false);
-    toggle.focus();
-  }
+if(toggle&&menu){toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));}
+// Native details remains keyboard and touch accessible without JavaScript.
+institutionalMenus.forEach(item=>item.addEventListener('toggle',()=>{if(item.open)closeInstitutionalMenus(item);}));
+document.addEventListener('click',e=>{institutionalMenus.forEach(item=>{if(item.open&&!item.contains(e.target))item.open=false;});});
+document.addEventListener('keydown',e=>{
+  if(e.key!=='Escape')return;
+  const active=institutionalMenus.find(item=>item.open);
+  if(active){active.open=false;active.querySelector('summary').focus();return;}
+  if(toggle&&toggle.getAttribute('aria-expanded')==='true'){setMenu(false);toggle.focus();}
 });
 
 // Animate only content entering the viewport after initial rendering.
