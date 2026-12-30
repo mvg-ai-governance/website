@@ -204,4 +204,22 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/contacto/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/contact/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/colabore/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/colabore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/colabora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/collaborate/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/collaborate/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/colabore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/colabora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/collaborate/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/colabora/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/colabore/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/collaborate/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/colabora/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/collaborate/"/>
+  </url>
 </urlset>
