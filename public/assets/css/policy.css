@@ -38,8 +38,6 @@
 .policy-table thead th{background:var(--navy);color:#fff}
 .policy-table tbody th{font-weight:700;width:28%;background:var(--paper)}
 .policy-table tr:last-child td,.policy-table tr:last-child th{border-bottom:0}
-.policy-history{margin-top:32px}
-.policy-history h2{font-size:20px;color:var(--navy)}
 /* A dedicated print view uses the same authoritative URL and content. */
 html.policy-print-view body.policy-page>.header,html.policy-print-view body.policy-page>.footer,
 html.policy-print-view body.policy-page>.skip-link,html.policy-print-view .policy-page .institution-breadcrumb,
@@ -52,3 +50,11 @@ html.policy-print-view .institution-layout{display:block;width:min(940px,calc(10
 html.policy-print-view .policy-page{background:#fff}
 html.policy-print-view .policy-actions{margin-top:18px}
 @media(max-width:470px){html.policy-print-view .policy-emblem{width:62px;height:62px}}
+
+/* Return navigation is only for the interactive reading page. */
+.policy-top{margin:20px 0 0!important}.policy-top a{text-decoration:underline;text-underline-offset:3px}
+html.policy-print-view .policy-page .policy-top{display:none!important}
+.policy-table-caption{font-size:15px;font-weight:700;color:var(--navy);margin:18px 0 6px!important}
+.policy-table:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.policy-table table{min-width:440px}
+.policy-table th,.policy-table td{word-break:normal;overflow-wrap:break-word}

@@ -276,5 +276,41 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-anticorrupcion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-riscos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-riscos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-riesgos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-riscos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-riesgos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-riesgos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-riscos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-riesgos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/risk-management-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-prevencao-e-combate-ao-assedio-e-a-discriminacao/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-prevencao-e-combate-ao-assedio-e-a-discriminacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-prevencion-y-lucha-contra-el-acoso-y-la-discriminacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-prevencao-e-combate-ao-assedio-e-a-discriminacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-prevencion-y-lucha-contra-el-acoso-y-la-discriminacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-prevencion-y-lucha-contra-el-acoso-y-la-discriminacion/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-prevencao-e-combate-ao-assedio-e-a-discriminacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-prevencion-y-lucha-contra-el-acoso-y-la-discriminacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
+  </url>
 </urlset>
 

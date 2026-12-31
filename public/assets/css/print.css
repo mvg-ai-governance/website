@@ -32,6 +32,8 @@
  .policy-page table tr{break-inside:avoid}
  .policy-page .institution-table th,.policy-page .institution-table td,.policy-page .policy-table th,.policy-page .policy-table td{border:1px solid #aaa;padding:2mm;color:#141414!important;background:#fff!important}
  .policy-page table thead th{font-weight:bold;background:#e9eef2!important}
- .policy-page .policy-history{margin-top:6mm}
+
  .policy-page .policy-hero .lead{font-size:10pt;margin:0 0 4mm;line-height:1.4}
 }
+
+@media print{.policy-page .policy-top{display:none!important}.policy-page .policy-table-caption{font-size:10pt;margin:3mm 0 1mm!important;break-after:avoid}.policy-page .policy-table table{min-width:0!important}}
