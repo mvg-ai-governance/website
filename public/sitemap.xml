@@ -384,5 +384,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-recursos-financieros-y-rendicion-de-cuentas/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-tratamento-de-manifestacoes-e-denuncias/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-tratamento-de-manifestacoes-e-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-tratamiento-de-manifestaciones-y-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-tratamento-de-manifestacoes-e-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-tratamiento-de-manifestaciones-y-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-tratamiento-de-manifestaciones-y-denuncias/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-tratamento-de-manifestacoes-e-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-tratamiento-de-manifestaciones-y-denuncias/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-handling-feedback-and-reports-of-misconduct/"/>
+  </url>
 </urlset>
 
