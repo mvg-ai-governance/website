@@ -258,5 +258,23 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/codigo-de-etica-y-conducta/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/code-of-ethics-and-conduct/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-anticorrupcao/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-anticorrupcao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-anticorrupcion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-anticorrupcao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-anticorrupcion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-anticorrupcion/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-anticorrupcao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-anticorrupcion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/anti-corruption-policy/"/>
+  </url>
 </urlset>
 
