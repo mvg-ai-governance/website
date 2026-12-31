@@ -20,3 +20,18 @@
  .policy-page a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
  .policy-page *{animation:none!important;transition:none!important;transform:none!important;box-shadow:none!important;opacity:1!important}
 }
+
+@media print{
+ .policy-page .support,.policy-page .institution-top,.policy-page .institution-toc{display:none!important}
+ .policy-page .institution-layout,.policy-page .institution-reading{display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important}
+ .policy-page .institution-chapter{border:0;padding:0;margin:0 0 5mm}
+ .policy-page .institution-chapter h2{border:0;padding:0}
+ .policy-page .institution-table,.policy-page .policy-table{overflow:visible!important;border:0;border-radius:0;margin:3mm 0 4mm}
+ .policy-page .institution-table table,.policy-page .policy-table table{width:100%!important;min-width:0!important;table-layout:auto;border-collapse:collapse;font-size:9.5pt;line-height:1.35}
+ .policy-page table thead{display:table-header-group}
+ .policy-page table tr{break-inside:avoid}
+ .policy-page .institution-table th,.policy-page .institution-table td,.policy-page .policy-table th,.policy-page .policy-table td{border:1px solid #aaa;padding:2mm;color:#141414!important;background:#fff!important}
+ .policy-page table thead th{font-weight:bold;background:#e9eef2!important}
+ .policy-page .policy-history{margin-top:6mm}
+ .policy-page .policy-hero .lead{font-size:10pt;margin:0 0 4mm;line-height:1.4}
+}

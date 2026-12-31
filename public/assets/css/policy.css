@@ -30,3 +30,25 @@
  .policy-toc ol{columns:1}
  .policy-content{padding:24px 0 36px}
 }
+
+/* Tables are part of the authoritative policy text, including version history. */
+.policy-table{overflow-x:auto;border:1px solid var(--line);border-radius:6px;margin:16px 0 24px}
+.policy-table table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}
+.policy-table th,.policy-table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.policy-table thead th{background:var(--navy);color:#fff}
+.policy-table tbody th{font-weight:700;width:28%;background:var(--paper)}
+.policy-table tr:last-child td,.policy-table tr:last-child th{border-bottom:0}
+.policy-history{margin-top:32px}
+.policy-history h2{font-size:20px;color:var(--navy)}
+/* A dedicated print view uses the same authoritative URL and content. */
+html.policy-print-view body.policy-page>.header,html.policy-print-view body.policy-page>.footer,
+html.policy-print-view body.policy-page>.skip-link,html.policy-print-view .policy-page .institution-breadcrumb,
+html.policy-print-view .policy-page .policy-toc,html.policy-print-view .policy-page .institution-toc,
+html.policy-print-view .policy-page .institution-top,html.policy-print-view .policy-page .support,
+html.policy-print-view .policy-page [data-policy-print],html.policy-print-view .policy-page .policy-back{display:none!important}
+html.policy-print-view .policy-emblem{display:block;width:84px;height:84px;object-fit:contain;flex:none}
+html.policy-print-view .policy-hero{background:#fff}
+html.policy-print-view .institution-layout{display:block;width:min(940px,calc(100% - 36px));margin-inline:auto}
+html.policy-print-view .policy-page{background:#fff}
+html.policy-print-view .policy-actions{margin-top:18px}
+@media(max-width:470px){html.policy-print-view .policy-emblem{width:62px;height:62px}}
