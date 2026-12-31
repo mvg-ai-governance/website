@@ -312,5 +312,41 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-prevencion-y-lucha-contra-el-acoso-y-la-discriminacion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/policy-on-preventing-and-combating-harassment-and-discrimination/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-privacidade-de-dados/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-privacidade-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-privacidad-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-privacidade-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-privacidad-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-privacidad-de-datos/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-privacidade-de-dados/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-privacidad-de-datos/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/data-privacy-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-seguranca-da-informacao/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-seguranca-da-informacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-seguridad-de-la-informacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-seguranca-da-informacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-seguridad-de-la-informacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-seguridad-de-la-informacion/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-seguranca-da-informacao/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-seguridad-de-la-informacion/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
+  </url>
 </urlset>
 
