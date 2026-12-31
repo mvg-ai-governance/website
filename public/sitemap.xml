@@ -348,5 +348,41 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-seguridad-de-la-informacion/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/information-security-policy/"/>
   </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-responsabilidade-socioambiental/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-responsabilidade-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-responsabilidad-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-responsabilidade-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-responsabilidad-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-responsabilidad-socioambiental/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-responsabilidade-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-responsabilidad-socioambiental/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/social-and-environmental-responsibility-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-recursos-financeiros-e-prestacao-de-contas/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-recursos-financeiros-e-prestacao-de-contas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-recursos-financieros-y-rendicion-de-cuentas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-recursos-financeiros-e-prestacao-de-contas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-recursos-financieros-y-rendicion-de-cuentas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+  </url>
+  <url><loc>https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-recursos-financieros-y-rendicion-de-cuentas/</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://mvg-ai-governance.org/pt-br/governanca-e-transparencia/politica-de-gestao-de-recursos-financeiros-e-prestacao-de-contas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mvg-ai-governance.org/es/gobernanza-y-transparencia/politica-de-gestion-de-recursos-financieros-y-rendicion-de-cuentas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mvg-ai-governance.org/en/governance-and-transparency/financial-resource-management-and-accountability-policy/"/>
+  </url>
 </urlset>
 
