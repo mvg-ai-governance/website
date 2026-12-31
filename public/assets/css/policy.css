@@ -1,0 +1,32 @@
+/* Shared screen layout for governance documents. */
+.policy-wrap{width:min(940px,calc(100% - 48px));margin-inline:auto}
+.policy-hero{padding:44px 0 32px;background:linear-gradient(110deg,#f2f5f7,#fff 70%,#dceef5);border-bottom:1px solid var(--line)}
+.policy-hero h1{font-size:clamp(28px,4vw,42px);line-height:1.16;color:var(--navy);margin:12px 0 6px;letter-spacing:-.6px}
+.policy-identification{display:flex;align-items:center;gap:24px}
+.policy-emblem{display:none}
+.policy-organization{font-size:15px;font-weight:700;color:var(--navy);margin:0}
+.policy-meta{display:flex;flex-wrap:wrap;gap:6px 20px;color:var(--muted,#415565);font-size:14px;margin:12px 0 0}
+.policy-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:24px 0 8px}
+.policy-actions .btn{font-family:inherit;cursor:pointer}
+.policy-actions [hidden]{display:none}
+.policy-content{padding:36px 0 56px}
+.policy-toc{background:#f2f5f7;border:1px solid #dbe5ea;border-radius:8px;padding:24px 28px;margin:0 0 36px}
+.policy-toc h2{margin:0 0 10px;font-size:22px;color:var(--navy)}
+.policy-toc ol{padding-left:24px;margin:0;columns:2;column-gap:36px}
+.policy-toc li{padding:3px 0;break-inside:avoid}
+.policy-toc a{text-decoration:underline;text-underline-offset:3px}
+.policy-text section{margin:0 0 32px;scroll-margin-top:24px}
+.policy-text h2{font-size:clamp(22px,3vw,27px);line-height:1.28;color:var(--navy);margin:0 0 14px}
+.policy-text h3{font-size:19px;line-height:1.4;color:var(--navy);margin:22px 0 10px;scroll-margin-top:24px}
+.policy-text p{margin:0 0 14px;max-width:none}
+.policy-text ul{padding-left:25px;margin:0 0 18px}
+.policy-text li{margin:0 0 6px}
+.policy-signature{border-top:1px solid var(--line);padding-top:24px;margin-top:42px;font-size:14px;line-height:1.65}
+.policy-signature p{margin:0 0 5px}
+@media(max-width:700px){
+ .policy-wrap{width:calc(100% - 36px)}
+ .policy-hero{padding:30px 0 22px}
+ .policy-toc{padding:18px}
+ .policy-toc ol{columns:1}
+ .policy-content{padding:24px 0 36px}
+}
