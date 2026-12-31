@@ -37,3 +37,11 @@
 }
 
 @media print{.policy-page .policy-top{display:none!important}.policy-page .policy-table-caption{font-size:10pt;margin:3mm 0 1mm!important;break-after:avoid}.policy-page .policy-table table{min-width:0!important}}
+
+/* Restore the closing table border in printed documents without changing screen styles. */
+@media print{
+ .policy-page .institution-table,.policy-page .policy-table{margin-bottom:6mm}
+ .policy-page .institution-table table,.policy-page .policy-table table{border:1px solid #aaa}
+ .policy-page .institution-table tr:last-child > th,.policy-page .institution-table tr:last-child > td,
+ .policy-page .policy-table tr:last-child > th,.policy-page .policy-table tr:last-child > td{border-bottom:1px solid #aaa!important}
+}
